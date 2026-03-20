@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "firebase deploy --only firestore --project smartwaybill2": "smartwaybill2"
+  },
+  "targets": {},
+  "etags": {}
+}

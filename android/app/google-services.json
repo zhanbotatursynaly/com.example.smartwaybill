@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "431446601414",
+    "project_id": "smartwaybill2",
+    "storage_bucket": "smartwaybill2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:431446601414:android:4319488acff46833c8f1c7",
+        "android_client_info": {
+          "package_name": "com.example.smartwaybill"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "431446601414-2ur3h54dfsueec0p20mvv6mc4o2amev0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.smartwaybill",
+            "certificate_hash": "b9bf5e48eea36cc8e36842d757d095db92c6268e"
+          }
+        },
+        {
+          "client_id": "431446601414-5sp9do08jjn69diplnfonk1jeql2l17a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbvoh0B1YlmM6ISSzV27ds3U42Divhlks"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "431446601414-5sp9do08jjn69diplnfonk1jeql2l17a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
